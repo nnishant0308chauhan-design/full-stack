@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<style>
+body.dark {
+    --bg: #1e1e1e;
+    --text: #fff;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+main div {
+    padding: 20px;
+    border: 1px solid #aaa;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <h2>Dashboard</h2>
+    <button id="toggleBtn">Theme</button>
+</header>
+
+<main>
+    <div>Total Users: 150</div>
+    <div>Orders Today: 45</div>
+    <div>Revenue: ₹25000</div>
+    <div>Growth: +10%</div>
+</main>
+
+<script>
+const btn = document.getElementById("toggleBtn");
+btn.onclick = () => {
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
